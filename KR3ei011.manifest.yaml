@@ -1,0 +1,206 @@
+canonical_identifier: bkk:krp/KR3ei011/v1
+canonical_location: https://kanripo.org/bkk/KR3ei011/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 家傳女科經驗摘奇
+  identifiers:
+    krp: KR3ei011
+  tags:
+    kr-categories: KR3ei
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ei011.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:2c426f1cb046eea9f1b83c91da412823d114fdb43630100164c8470574a0840e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:91ce8c3727515235cb635aeebcc9a9c23370118fd039e85c52fc38a5fff533fd'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 426
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 1653
+  label: 求子
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d4.h1s1
+    span:
+    - body
+    - 1653
+    - 2321
+  label: 補母益子論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d5.h1s1
+    span:
+    - body
+    - 2321
+    - 7631
+  label: 妊娠
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d6.h1s1
+    span:
+    - body
+    - 7631
+    - 8302
+  label: 產後總論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d7.h1s1
+    span:
+    - body
+    - 8302
+    - 9254
+  label: 產後生化湯論
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d8.h1s1
+    span:
+    - body
+    - 9254
+    - 9622
+  label: 一論血塊
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d9.h1s1
+    span:
+    - body
+    - 9622
+    - 10281
+  label: 二論血暈
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d10.h1s1
+    span:
+    - body
+    - 10281
+    - 10846
+  label: 產後厥症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d11.h1s1
+    span:
+    - body
+    - 10846
+    - 11326
+  label: 產後血崩
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d12.h1s1
+    span:
+    - body
+    - 11326
+    - 11847
+  label: 產後類傷寒三陰症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d13.h1s1
+    span:
+    - body
+    - 11847
+    - 12394
+  label: 產後類傷寒三陽症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d14.h1s1
+    span:
+    - body
+    - 12394
+    - 12863
+  label: 產後類症
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d15.h1s1
+    span:
+    - body
+    - 12863
+    - 13275
+  label: 產後忿怒
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d16.h1s1
+    span:
+    - body
+    - 13275
+    - 13601
+  label: 產後傷食
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d17.h1s1
+    span:
+    - body
+    - 13601
+    - 13918
+  label: 產後氣短似喘
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d18.h1s1
+    span:
+    - body
+    - 13918
+    - 14596
+  label: 產後妄言妄見
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3ei011_jc_000-d19.h1s1
+    span:
+    - body
+    - 14596
+    - 14912
+  label: 產後類中風
+  type: section
+  level: 1
+hash: sha256:4a55fdde5d5acd3ef93a82863bdb35fb3b44784a2730b24c840038d120db5355
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
