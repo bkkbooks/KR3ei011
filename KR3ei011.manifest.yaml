@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:2c426f1cb046eea9f1b83c91da412823d114fdb43630100164c8470574a0840e'}
+  - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:b52841dd0b00b2a5de7618dc9118e1e5b346521327e0193ddc6b3464746e412d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:91ce8c3727515235cb635aeebcc9a9c23370118fd039e85c52fc38a5fff533fd'}
+  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:9b1c31ed835f0f5deaa56880e98f8f6feb17909337cd7363fec747545fcb0da1'}
 table_of_contents:
 - ref:
     seq: 0
@@ -200,7 +200,4 @@ table_of_contents:
   label: 產後類中風
   type: section
   level: 1
-hash: sha256:4a55fdde5d5acd3ef93a82863bdb35fb3b44784a2730b24c840038d120db5355
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:3b500ffceeb4851e65b112d4d9b3a65693b8a5b536d00f72d10cbb542ed8e35e
