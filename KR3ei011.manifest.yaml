@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR3ei011/v1
 canonical_location: https://kanripo.org/bkk/KR3ei011/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 家傳女科經驗摘奇
   identifiers:
@@ -16,9 +16,9 @@ metadata:
     short: bkk
 assets:
   parts:
-  - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:b52841dd0b00b2a5de7618dc9118e1e5b346521327e0193ddc6b3464746e412d'}
+  - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:51f1678cbe02cb00d1007b8f63c21f3357924aa5e8b79348636691a35bfd4880'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:9b1c31ed835f0f5deaa56880e98f8f6feb17909337cd7363fec747545fcb0da1'}
+  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:10fb66f6cee7544fb73609af8e268b1dbfc58059b4f1e64fe9fbc618fe9225d9'}
 table_of_contents:
 - ref:
     seq: 0
@@ -200,4 +200,7 @@ table_of_contents:
   label: 產後類中風
   type: section
   level: 1
-hash: sha256:3b500ffceeb4851e65b112d4d9b3a65693b8a5b536d00f72d10cbb542ed8e35e
+hash: sha256:ccdbfa89aa6c07de496d1e62447cc1895e2e148eb0f2dacd9fec44d92cc9120b
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
