@@ -18,7 +18,7 @@ assets:
   parts:
   - {seq: 0, filename: KR3ei011_000.yaml, hash: 'sha256:51f1678cbe02cb00d1007b8f63c21f3357924aa5e8b79348636691a35bfd4880'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:10fb66f6cee7544fb73609af8e268b1dbfc58059b4f1e64fe9fbc618fe9225d9'}
+  - {seq: 0, role: markers, filename: assets/KR3ei011_000.markers.yaml, hash: 'sha256:0790159fa971451e63b873617d29e14af5da8e507f69e7d6574c64be0e9a657c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -200,7 +200,7 @@ table_of_contents:
   label: 產後類中風
   type: section
   level: 1
-hash: sha256:ccdbfa89aa6c07de496d1e62447cc1895e2e148eb0f2dacd9fec44d92cc9120b
+hash: sha256:6ba23246d3b5a50c847bb3c64d72ab1f22f9193beeb3f99ec3cb33eda3c35eac
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
